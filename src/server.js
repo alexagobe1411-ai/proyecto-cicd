@@ -5,7 +5,7 @@ const { crearSaludo } = require('./saludo');
 // Estos valores los pone el pipeline al arrancar el contenedor
 const ENTORNO = process.env.ENTORNO || 'LOCAL';
 const VERSION = process.env.VERSION || '0';
-const COLOR = ENTORNO === 'PRODUCCION' ? '#1b7f3b' : '#1f5fbf';
+const COLOR = ENTORNO === 'PRODUCCION' ? '#1b7f5b' : '#1f5fbf;
 
 const servidor = http.createServer((peticion, respuesta) => {
   // /version la usan las pruebas del pipeline para saber qué versión hay desplegada
