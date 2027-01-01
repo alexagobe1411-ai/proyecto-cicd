@@ -1,5 +1,5 @@
 // TEXTO QUE SE CAMBIA EN LA DEMO
-const MENSAJE = 'Hola, esta es mi aplicación';
+const MENSAJE = 'PIPELINE,desde DESA A Produccion';
 
 // Devuelve el saludo con el nombre del entorno
 function crearSaludo(entorno) {
